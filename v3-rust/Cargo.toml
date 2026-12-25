@@ -1,0 +1,14 @@
+[package]
+name = "oledv3"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+chrono = "0.4"
+ctrlc = "3.4"
+embedded-graphics = "0.8"
+hidapi = "2.6"
+nvml-wrapper = "0.10"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1.0", features = ["derive"] }
+sysinfo = "0.33"
