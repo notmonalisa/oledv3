@@ -3,8 +3,6 @@ No requirements to GG Engine.
 
 You can use either Go or Rust build for windows :))
 
-~~Only supports Windows for now.~~
+Windows users, use [v3-go](v3-go) or [v3-rust](v3-rust) || Linux users, use [go-linux](go-linux) or [rust-linux](rust-linux)
 
-Linux related stuffs over at [go-linux](go-linux) :))
-
-Happy tweaking!
+:))
