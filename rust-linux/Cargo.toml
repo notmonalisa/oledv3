@@ -1,0 +1,16 @@
+[package]
+name = "oledv3"
+version = "0.1.0"
+edition = "2026"
+
+[dependencies]
+anyhow = "1"
+chrono = "0.4"
+ctrlc = "3"
+font8x8 = "0.3"
+hidapi = "2.6"
+image = "0.25"
+nvml-wrapper = "0.13"
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "json", "rustls"] }
+serde = { version = "1", features = ["derive"] }
+sysinfo = "0.30"
