@@ -13,4 +13,4 @@ From the project directory, run:
 cargo build --release
 ```
 
-This binary also needs udev rules to run without root permissions. Please refer to [go-linux/udev-rules.md](go-linux/udev-rules.md)
+This binary also needs udev rules to run without root permissions. Please refer to [go-linux/udev-rules.md](../go-linux/udev-rules.md)
